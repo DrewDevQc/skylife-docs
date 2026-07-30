@@ -1,0 +1,109 @@
+site_name: SkyLife Roleplay
+site_description: Documentation officielle et règlements de SkyLife Roleplay
+site_author: Équipe SkyLife
+site_url: https://docs.skylife-rp.example/
+
+repo_name: SkyLife Roleplay
+
+copyright: Copyright &copy; 2026 SkyLife Roleplay
+
+theme:
+  name: material
+  language: fr
+  logo: assets/logo-placeholder.svg
+  favicon: assets/favicon.svg
+  icon:
+    repo: fontawesome/brands/discord
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passer au thème clair
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passer au thème sombre
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+nav:
+  - Accueil: index.md
+  - Commencer:
+      - Guide du nouveau joueur: commencer/guide-nouveau.md
+      - Lexique RP: commencer/lexique.md
+  - Règlements:
+      - Règlement général: reglements/general.md
+      - Règlement Roleplay: reglements/roleplay.md
+      - Règlement des scènes: reglements/scenes.md
+      - Zones protégées: reglements/zones-protegees.md
+      - Sanctions: reglements/sanctions.md
+  - Illégal:
+      - Organisations criminelles: illegal/organisations.md
+      - Laboratoires clandestins: illegal/laboratoires.md
+      - Braquages et prises d'otages: illegal/braquages.md
+      - Conflits et guerres: illegal/conflits.md
+  - Légal:
+      - Forces de l'ordre: legal/forces-ordre.md
+      - Services médicaux: legal/ems.md
+      - Entreprises: legal/entreprises.md
+  - Justice:
+      - Code pénal: justice/code-penal.md
+      - Code de la route: justice/code-route.md
+  - Équipe:
+      - Règlement du staff: equipe/staff.md
+      - Règlement Discord: equipe/discord.md
+  - Univers:
+      - Lore de Los Santos: univers/lore.md
+      - Journal des modifications: changelog.md
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/VOTRE-LIEN
+      name: Discord SkyLife
+  status:
+    new: Nouveau
+    updated: Mis à jour
